@@ -1,3 +1,10 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "ShadowwHex",
+  description: "ShadowwHex - Roblox Builder & Python Developer",
+};
+
 export default function RootLayout({
   children,
 }: {
@@ -5,10 +12,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr">
-      <head>
-        <title>ShadowwHex | Terminal</title>
-      </head>
-      <body style={{ margin: 0, background: '#000' }}>
+      <body style={{ margin: 0, background: '#010205' }}>
         {children}
       </body>
     </html>
